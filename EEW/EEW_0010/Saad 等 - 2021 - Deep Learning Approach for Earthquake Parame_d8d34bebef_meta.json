@@ -1,0 +1,556 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Deep Learning Approach for Earthquake Parameters\nClassification in Earthquake Early Warning System",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.25,
+          60.0
+        ],
+        [
+          563.25,
+          60.0
+        ],
+        [
+          563.25,
+          110.98828125
+        ],
+        [
+          47.25,
+          110.98828125
+        ]
+      ]
+    },
+    {
+      "title": "I. INTRODUCTION",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          133.5,
+          369.0
+        ],
+        [
+          213.75,
+          369.0
+        ],
+        [
+          213.75,
+          378.0
+        ],
+        [
+          133.5,
+          378.0
+        ]
+      ]
+    },
+    {
+      "title": "II. PROPOSED ALGORITHM",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          376.224609375,
+          558.80859375
+        ],
+        [
+          496.5,
+          558.80859375
+        ],
+        [
+          496.5,
+          568.5
+        ],
+        [
+          376.224609375,
+          568.5
+        ]
+      ]
+    },
+    {
+      "title": "III. DATASET",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          143.736328125,
+          268.5
+        ],
+        [
+          204.75,
+          268.5
+        ],
+        [
+          204.75,
+          277.5
+        ],
+        [
+          143.736328125,
+          277.5
+        ]
+      ]
+    },
+    {
+      "title": "IV. RESULTS",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          144.0,
+          595.5
+        ],
+        [
+          204.0,
+          595.5
+        ],
+        [
+          204.0,
+          604.5
+        ],
+        [
+          144.0,
+          604.5
+        ]
+      ]
+    },
+    {
+      "title": "A. Location Classification",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          46.916015625,
+          713.109375
+        ],
+        [
+          155.25,
+          713.109375
+        ],
+        [
+          155.25,
+          723.75
+        ],
+        [
+          46.916015625,
+          723.75
+        ]
+      ]
+    },
+    {
+      "title": "B. Magnitude Classification",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          47.513671875,
+          407.21484375
+        ],
+        [
+          162.861328125,
+          407.21484375
+        ],
+        [
+          162.861328125,
+          417.99920654296875
+        ],
+        [
+          47.513671875,
+          417.99920654296875
+        ]
+      ]
+    },
+    {
+      "title": "C. Depth Classification",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          48.708984375,
+          713.3180084228516
+        ],
+        [
+          144.42971801757812,
+          713.3180084228516
+        ],
+        [
+          144.42971801757812,
+          723.2806091308594
+        ],
+        [
+          48.708984375,
+          723.2806091308594
+        ]
+      ]
+    },
+    {
+      "title": "D. Origin Time Classification",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          309.884765625,
+          456.71484375
+        ],
+        [
+          433.0554504394531,
+          456.71484375
+        ],
+        [
+          433.0554504394531,
+          466.9587097167969
+        ],
+        [
+          309.884765625,
+          466.9587097167969
+        ]
+      ]
+    },
+    {
+      "title": "V. ANALYSIS AND RESULT COMPARISON",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          349.62890625,
+          676.37109375
+        ],
+        [
+          525.33984375,
+          676.37109375
+        ],
+        [
+          525.33984375,
+          686.5412445068359
+        ],
+        [
+          349.62890625,
+          686.5412445068359
+        ]
+      ]
+    },
+    {
+      "title": "VI. CONCLUSION",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          136.19850158691406,
+          431.1792297363281
+        ],
+        [
+          212.643310546875,
+          431.1792297363281
+        ],
+        [
+          212.643310546875,
+          441.141845703125
+        ],
+        [
+          136.19850158691406,
+          441.141845703125
+        ]
+      ]
+    },
+    {
+      "title": "ACKNOWLEDGMENT",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          129.69140625,
+          713.4188690185547
+        ],
+        [
+          217.99098205566406,
+          713.4188690185547
+        ],
+        [
+          217.99098205566406,
+          723.3814697265625
+        ],
+        [
+          129.69140625,
+          723.3814697265625
+        ]
+      ]
+    },
+    {
+      "title": "REFERENCES",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          406.705078125,
+          141.01971435546875
+        ],
+        [
+          465.3541564941406,
+          141.01971435546875
+        ],
+        [
+          465.3541564941406,
+          150.9822998046875
+        ],
+        [
+          406.705078125,
+          150.9822998046875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          127
+        ],
+        [
+          "Span",
+          39
+        ],
+        [
+          "Text",
+          16
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          115
+        ],
+        [
+          "Span",
+          103
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          107
+        ],
+        [
+          "Span",
+          67
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          224
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "FigureGroup",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          369
+        ],
+        [
+          "Line",
+          132
+        ],
+        [
+          "ListItem",
+          23
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\Saad \u7b49 - 2021 - Deep Learning Approach for Earthquake Parameters Classification in Earthquake Early Warning System"
+}

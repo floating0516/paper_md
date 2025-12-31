@@ -1,0 +1,10 @@
+# 说明：
+# - 统一文本文件换行处理，避免不同系统下的 CRLF/LF 差异导致无意义的 diff
+# - 不启用 LFS，保持仓库行为最简单（如需对大量图片启用 LFS，可再调整）
+
+* text=auto
+
+*.md  text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+

@@ -1,0 +1,25 @@
+# 说明：
+# - 这个仓库主要是论文 Markdown、元数据 JSON、以及提取的图片资源
+# - 为了确保“整个目录”能被完整提交，这里只忽略常见的系统/编辑器临时文件
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# 编辑器/IDE
+.vscode/
+.idea/
+
+# Python 缓存（如果后续加入脚本）
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*~
+

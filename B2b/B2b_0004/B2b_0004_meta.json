@@ -1,0 +1,964 @@
+{
+  "table_of_contents": [
+    {
+      "title": "基于北斗三号 PPP-B2b 改正信息的\n实时精密单点定位性能评估",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          135.8639798488665,
+          172.67578125
+        ],
+        [
+          464.4609375,
+          172.67578125
+        ],
+        [
+          464.4609375,
+          223.65625
+        ],
+        [
+          135.8639798488665,
+          223.65625
+        ]
+      ]
+    },
+    {
+      "title": "Real-time precise point positioning performance evaluation based on BDS-3 PPP-B2b correction information",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          96.08060453400503,
+          543.517578125
+        ],
+        [
+          504.4231738035264,
+          543.517578125
+        ],
+        [
+          504.4231738035264,
+          581.341796875
+        ],
+        [
+          96.08060453400503,
+          581.341796875
+        ]
+      ]
+    },
+    {
+      "title": "1 基于 PPP-B2b 的精密单点定位模型\n与数据处理",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          61.11328125,
+          184.5986328125
+        ],
+        [
+          290.4937027707808,
+          184.5986328125
+        ],
+        [
+          290.4937027707808,
+          218.3115234375
+        ],
+        [
+          61.11328125,
+          218.3115234375
+        ]
+      ]
+    },
+    {
+      "title": "1.1 基于 PPP-B2b 改正信息的实时 PPP 模型",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          61.551637279596974,
+          239.279296875
+        ],
+        [
+          290.4937027707808,
+          239.279296875
+        ],
+        [
+          290.4937027707808,
+          251.1754229741763
+        ],
+        [
+          61.551637279596974,
+          251.1754229741763
+        ]
+      ]
+    },
+    {
+      "title": "1.2 BDS-3 PPP-B2b 实时改正信息计算方法",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          310.01007556675063,
+          265.591796875
+        ],
+        [
+          536.7002518891687,
+          265.591796875
+        ],
+        [
+          536.7002518891687,
+          277.103515625
+        ],
+        [
+          310.01007556675063,
+          277.103515625
+        ]
+      ]
+    },
+    {
+      "title": "1.2.1 卫星轨道改正",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          310.7607052896725,
+          351.9296875
+        ],
+        [
+          406.09068010075566,
+          351.9296875
+        ],
+        [
+          406.09068010075566,
+          363.6420302760463
+        ],
+        [
+          310.7607052896725,
+          362.89225289403385
+        ]
+      ]
+    },
+    {
+      "title": "1.2.2 卫星钟差改正",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          310.7607052896725,
+          689.0454140694568
+        ],
+        [
+          406.09068010075566,
+          689.0454140694568
+        ],
+        [
+          406.09068010075566,
+          699.5422974176313
+        ],
+        [
+          310.7607052896725,
+          699.5422974176313
+        ]
+      ]
+    },
+    {
+      "title": "1.2.3 卫星码间偏差改正",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          60.80100755667506,
+          137.20926090828138
+        ],
+        [
+          177.8992443324937,
+          137.20926090828138
+        ],
+        [
+          177.8992443324937,
+          148.0078125
+        ],
+        [
+          60.80100755667506,
+          148.0078125
+        ]
+      ]
+    },
+    {
+      "title": "1.3 基于 PPP-B2b 的实时 PPP 数据处理策略",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          310.01007556675063,
+          287.3818359375
+        ],
+        [
+          538.9609375,
+          287.3818359375
+        ],
+        [
+          538.9609375,
+          298.41139804096167
+        ],
+        [
+          310.01007556675063,
+          298.41139804096167
+        ]
+      ]
+    },
+    {
+      "title": "2 实时 PPP 性能评估实验",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          60.53125,
+          267.236328125
+        ],
+        [
+          223.68765743073047,
+          267.236328125
+        ],
+        [
+          223.68765743073047,
+          282.037109375
+        ],
+        [
+          60.53125,
+          282.037109375
+        ]
+      ]
+    },
+    {
+      "title": "2.1 实验方案设计",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          60.80100755667506,
+          303.416015625
+        ],
+        [
+          162.1360201511335,
+          303.416015625
+        ],
+        [
+          162.1360201511335,
+          314.927734375
+        ],
+        [
+          60.80100755667506,
+          314.927734375
+        ]
+      ]
+    },
+    {
+      "title": "2.2 定位精度评估方法",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          60.80100755667506,
+          102.71950133570792
+        ],
+        [
+          186.15617128463475,
+          102.71950133570792
+        ],
+        [
+          186.15617128463475,
+          114.294921875
+        ],
+        [
+          60.80100755667506,
+          114.294921875
+        ]
+      ]
+    },
+    {
+      "title": "2.3 定位结果评估",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          60.80100755667506,
+          652.3063223508459
+        ],
+        [
+          161.38539042821156,
+          652.3063223508459
+        ],
+        [
+          161.38539042821156,
+          663.552983081033
+        ],
+        [
+          60.80100755667506,
+          663.552983081033
+        ]
+      ]
+    },
+    {
+      "title": "2.3.1 各模式定位精度评估",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          60.80100755667506,
+          671.0507569011576
+        ],
+        [
+          189.1586901763224,
+          671.0507569011576
+        ],
+        [
+          189.1586901763224,
+          682.0693359375
+        ],
+        [
+          60.80100755667506,
+          682.0693359375
+        ]
+      ]
+    },
+    {
+      "title": "2.3.2 各模式收敛时间评估",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          60.80100755667506,
+          686.0463045414069
+        ],
+        [
+          189.1586901763224,
+          686.0463045414069
+        ],
+        [
+          189.1586901763224,
+          696.5431878895814
+        ],
+        [
+          60.80100755667506,
+          696.5431878895814
+        ]
+      ]
+    },
+    {
+      "title": "3 结论",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          60.80100755667506,
+          414.0107421875
+        ],
+        [
+          111.09319899244332,
+          414.0107421875
+        ],
+        [
+          111.09319899244332,
+          427.9892578125
+        ],
+        [
+          60.80100755667506,
+          427.9892578125
+        ]
+      ]
+    },
+    {
+      "title": "致谢",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          309.640625,
+          735.5166015625
+        ],
+        [
+          336.2821158690176,
+          735.5166015625
+        ],
+        [
+          336.2821158690176,
+          747.5280498664292
+        ],
+        [
+          309.640625,
+          747.5280498664292
+        ]
+      ]
+    },
+    {
+      "title": "参考文献:",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          60.80100755667506,
+          101.5498046875
+        ],
+        [
+          115.5969773299748,
+          101.5498046875
+        ],
+        [
+          115.5969773299748,
+          113.8837890625
+        ],
+        [
+          61.404296875,
+          114.71593944790739
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          54
+        ],
+        [
+          "Span",
+          24
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          76
+        ],
+        [
+          "Span",
+          34
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          119
+        ],
+        [
+          "Line",
+          85
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          68
+        ],
+        [
+          "Span",
+          55
+        ],
+        [
+          "TableCell",
+          34
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          121
+        ],
+        [
+          "Span",
+          29
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          82
+        ],
+        [
+          "Span",
+          37
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          131
+        ],
+        [
+          "Span",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "FigureGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          84
+        ],
+        [
+          "TableCell",
+          55
+        ],
+        [
+          "Span",
+          6
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          70
+        ],
+        [
+          "TableCell",
+          56
+        ],
+        [
+          "Span",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          77
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Span",
+          9
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          83
+        ],
+        [
+          "Span",
+          14
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          135
+        ],
+        [
+          "Span",
+          55
+        ],
+        [
+          "ListItem",
+          26
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\B2b_0004",
+  "title": "基于北斗三号 PPP-B2b 改正信息的 实时精密单点定位性能评估",
+  "title_zh": "基于北斗三号 PPP-B2b 改正信息的 实时精密单点定位性能评估",
+  "abstract_zh": "<span id=\"page-0-0\"></span>收稿日期: 2024-08-16; 接受日期: 2024-10-21\n\n基金项目: 国家重大科技基础设施高精度地基授时系统\n\nTaking the CSRS-PPP positioning results as a reference, the real-time PPP performance of the PPP-B2b was evaluated using extended Kalman filtering for parameter estimation, and compared with the positioning results of the broadcast ephemeris and the WUM product. The results show that among the five modes of PPP-B2b, the B1C/B2a&L1/L2 has the best positioning performance, and the three-dimensional positioning accuracy of PPP-B2b and the WUM product is 4.08 cm, 2.44 cm, which is 91.7% and 93% higher than that of the broadcast ephemeris, respectively. The positioning accuracy of PPP-B2b and the WUM product both reach the centimeter level, and the convergence time is within 30 min, in which the positioning accuracy of the PPP-B2b is slightly lower than that of the WUM product, and the positioning performance of the dual system is significantly better than that of the single system.\n\n**Key words:** PPP-B2b; precise point positioning; extend Kalman filtering; positioning accuracy; convergence time\n\n2020年7月31日,北斗三号全球卫星导航系统(BeiDou-3 Navigation Satellite System,BDS-3)正式开通服务<sup>[1]</sup>,为用户提供定位导航授时、星基增强、精密单点定位(precise point positioning,PPP)、国际搜救、短报文通信等服务<sup>[2]</sup>。目前,BDS-3提供B1C、B2a、B1I、B3I、B2b 5种公开服务信号<sup>[3]</sup>,其中B2b信号共有两种,分别为导航定位授时服务(radio navigation satellite service,RNSS)B2b信号和PPP服务B2b信号。RNSS服务B2b信号由中圆地球轨道(medium earth orbit,MEO)卫星和倾斜地球同步轨道(inclined geosynchronous orbit,IGSO)卫星播发,提供基本导航服务;PPP服务B2b信号由地球静止轨道(geostationary earth orbit,GEO)卫星播发<sup>[4]</sup>,向中国及周边地区提供PPP服务。\n\n传统的精密单点定位需要通过获取精密卫星轨道和钟差等产品实现。精密产品一般由国际GNSS(Global Navigation Satellite System)服务组织(International GNSS Service, IGS)、全球连续监测评估系统(international GNSS Monitoring and Assessment System, iGMAS)等机构通过网络播发[5-8],过于依赖通信网络。而北斗 PPP-B2b 服务通过 3 颗 GEO卫星向用户播发轨道、钟差和码间偏差(differential code bias, DCB)改正信息[9],不受网络限制。用户仅需接收卫星端的信号,根据接收到的观测数据、广播星历和实时 PPP-B2b 电文,参考 PPP-B2b 信号接口文件改正轨道、钟差和码间偏差,即可实现北斗实时 PPP,对远洋区域[10-12]、无人区等无网络区域的资源勘测有重要意义。与传统商业 PPP 相比,\n\nPPP-B2b 可为用户提供公开免费的服务,降低了使用成本,而且可以获得实时 PPP 定位和定时解。\n\n目前对北斗三号 PPP-B2b 定位服务的研究主 要是针对 BDS-3 单系统以及使用事后仿实时的处 理方式进行定位解算,在BDS-3和GPS(Global Positioning System) 双系统定位以及实时定位解算 方面的相关研究较少。何旭蕾等[13]对 PPP-B2b 信号 进行解析并使用研发的接收机对其定位精度进行 评估,结果表明, PPP 解算的 E、N、U 方向的定 位精度分别为 0.45、0.31、0.80 m。Liu 等[14]针对 PPP-B2b 信号,提出了一种新的调制方法,并进行 了定位解算。结果表明, BDS-3系统中, PPP解算 的水平、垂直方向的定位精度分别优于 0.15、0.3 m。 该研究仅针对 BDS-3 系统, 并未对 BDS-3 和 GPS 双系统的定位性能进行研究。Yang等[15]基于 BDS-3 B1C/B2a 频率组合模式对 PPP-B2b 服务的定位性能 进行了评估。结果表明,在 BDS-3 B1C/B2a 频率组 合模式下,静态 PPP 解算的水平、垂直方向的定 位精度分别优于 0.3、0.5 m, 收敛时间少于 30 min。 该研究仅针对 BDS-3 B1C/B2a 模式,并未对 BDS-3 其他频率组合模式的定位性能进行研究。较多学 者[16-22]使用中国及周边地区测站的观测数据进行定 位,并分析北斗三号 PPP-B2b 信号的定位精度,结 果表明, PPP-B2b 的定位精度可达到静态厘米级、 动态分米级。这些研究中采用的均是事后仿实时的 处理方式进行定位解算,并未进行实时定位解算。\n\n基于以上研究,为了评估 PPP-B2b 改正信息的 实时 PPP 定位性能,本文利用双频无电离层组合\n\n伪距和相位观测值,结合实时获取的北斗 PPP-B2b 改正信息,通过扩展卡尔曼滤波进行 BDS-3 单系统、GPS 单系统、BDS-3 和 GPS 双系统的实时 PPP 定位解算,并分析北斗 PPP-B2b 信号的实时定位性能。"
+}

@@ -1,0 +1,1034 @@
+{
+  "table_of_contents": [
+    {
+      "title": "ORIGINAL ARTICLE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          53.546875,
+          65.27294921875
+        ],
+        [
+          143.27590942382812,
+          65.27294921875
+        ],
+        [
+          143.27590942382812,
+          75.52215576171875
+        ],
+        [
+          53.546875,
+          75.52215576171875
+        ]
+      ]
+    },
+    {
+      "title": "Performance assessment of the BDS‑3 PPP‑B2b service for real‑time \nearthquake source description: a case study for the 2021 Mw 7.4 \nMaduo earthquake",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          51.023597717285156,
+          105.44091796875
+        ],
+        [
+          485.0316162109375,
+          105.44091796875
+        ],
+        [
+          485.0316162109375,
+          158.238037109375
+        ],
+        [
+          51.023597717285156,
+          158.238037109375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.0546875,
+          243.3251953125
+        ],
+        [
+          89.10459899902344,
+          243.3251953125
+        ],
+        [
+          89.10459899902344,
+          254.37689208984375
+        ],
+        [
+          50.0546875,
+          254.37689208984375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          49.763671875,
+          467.7803955078125
+        ],
+        [
+          118.66639709472656,
+          467.7803955078125
+        ],
+        [
+          118.66639709472656,
+          479.7803955078125
+        ],
+        [
+          49.763671875,
+          479.7803955078125
+        ]
+      ]
+    },
+    {
+      "title": "Methodology",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          306.1417236328125,
+          368.07763671875
+        ],
+        [
+          378.6925354003906,
+          368.07763671875
+        ],
+        [
+          378.6925354003906,
+          380.31109619140625
+        ],
+        [
+          306.1417236328125,
+          380.31109619140625
+        ]
+      ]
+    },
+    {
+      "title": "Recovery of the precise satellite orbit and clock \nofsets with PPP‑B2b corrections",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          305.56640625,
+          480.470703125
+        ],
+        [
+          522.1465454101562,
+          480.470703125
+        ],
+        [
+          522.1465454101562,
+          505.2896423339844
+        ],
+        [
+          305.56640625,
+          505.2896423339844
+        ]
+      ]
+    },
+    {
+      "title": "PPP-B2b positioning model",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          49.541561712846345,
+          506.0900473933649
+        ],
+        [
+          176.39798488664985,
+          506.0900473933649
+        ],
+        [
+          176.39798488664985,
+          517.16259765625
+        ],
+        [
+          49.541561712846345,
+          517.16259765625
+        ]
+      ]
+    },
+    {
+      "title": "Real-time earthquake source inversion with PPP-B2b displacements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          304.7556675062972,
+          632.8
+        ],
+        [
+          482.6549118387909,
+          632.8
+        ],
+        [
+          482.6549118387909,
+          657.3642578125
+        ],
+        [
+          304.7556675062972,
+          657.3642578125
+        ]
+      ]
+    },
+    {
+      "title": "Experiment and results analysis",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          304.40234375,
+          105.0546875
+        ],
+        [
+          475.1486146095718,
+          105.0546875
+        ],
+        [
+          475.1486146095718,
+          116.2132701421801
+        ],
+        [
+          304.40234375,
+          116.2132701421801
+        ]
+      ]
+    },
+    {
+      "title": "Accuracy assessment of the PPP-B2b displacements over a relatively long time",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          304.7556675062972,
+          492.830078125
+        ],
+        [
+          541.87109375,
+          492.830078125
+        ],
+        [
+          541.87109375,
+          515.8369668246445
+        ],
+        [
+          304.7556675062972,
+          515.8369668246445
+        ]
+      ]
+    },
+    {
+      "title": "Accuracy assessment of the PPP‑B2b displacements \nduring a relatively short time",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          306.1417236328125,
+          506.02764892578125
+        ],
+        [
+          542.0323486328125,
+          506.02764892578125
+        ],
+        [
+          542.0323486328125,
+          530.29443359375
+        ],
+        [
+          306.1417236328125,
+          530.29443359375
+        ]
+      ]
+    },
+    {
+      "title": "Coseismic displacements derived from the PPP‑B2b \nduring the 2021 Mw 7.4 Maduo earthquake",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          50.0546875,
+          392.79638671875
+        ],
+        [
+          286.1013488769531,
+          392.79638671875
+        ],
+        [
+          286.1013488769531,
+          416.8166809082031
+        ],
+        [
+          50.0546875,
+          416.8166809082031
+        ]
+      ]
+    },
+    {
+      "title": "Magnitude inversion with the PPP‑B2b PGD",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          304.40234375,
+          618.3205413818359
+        ],
+        [
+          503.97454833984375,
+          618.3205413818359
+        ],
+        [
+          503.97454833984375,
+          629.3205413818359
+        ],
+        [
+          304.40234375,
+          629.3205413818359
+        ]
+      ]
+    },
+    {
+      "title": "Centroid moment tensor inversion \nwith the real‑time static coseismic ofsets derived \nfrom the coseismic displacements of the PPP‑B2b",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          306.1417236328125,
+          93.41363525390625
+        ],
+        [
+          532.6932983398438,
+          93.41363525390625
+        ],
+        [
+          532.6932983398438,
+          129.4056396484375
+        ],
+        [
+          306.1417236328125,
+          129.4056396484375
+        ]
+      ]
+    },
+    {
+      "title": "Fault slip distribution inversion with the real‑time \nstatic coseismic ofsets derived from the coseismic \ndisplacements of the PPP‑B2b",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          304.40234375,
+          244.11468505859375
+        ],
+        [
+          535.972412109375,
+          244.11468505859375
+        ],
+        [
+          535.972412109375,
+          280.1066589355469
+        ],
+        [
+          304.40234375,
+          280.1066589355469
+        ]
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          50.345703125,
+          354.93109130859375
+        ],
+        [
+          115.25959777832031,
+          354.93109130859375
+        ],
+        [
+          115.25959777832031,
+          366.93109130859375
+        ],
+        [
+          50.345703125,
+          366.93109130859375
+        ]
+      ]
+    },
+    {
+      "title": "Declarations",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          305.56640625,
+          473.41363525390625
+        ],
+        [
+          364.93359375,
+          473.41363525390625
+        ],
+        [
+          364.93359375,
+          484.41363525390625
+        ],
+        [
+          305.56640625,
+          484.41363525390625
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          306.1417236328125,
+          537.8441009521484
+        ],
+        [
+          364.98974609375,
+          537.8441009521484
+        ],
+        [
+          364.98974609375,
+          549.8441009521484
+        ],
+        [
+          306.1417236328125,
+          549.8441009521484
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          170
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          221
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          104
+        ],
+        [
+          "Span",
+          98
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "Equation",
+          11
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          109
+        ],
+        [
+          "Span",
+          91
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          141
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          214
+        ],
+        [
+          "Line",
+          85
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          174
+        ],
+        [
+          "TableCell",
+          75
+        ],
+        [
+          "Line",
+          70
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          24
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "Reference",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          278
+        ],
+        [
+          "Line",
+          133
+        ],
+        [
+          "ListItem",
+          34
+        ],
+        [
+          "Reference",
+          33
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          123
+        ],
+        [
+          "Line",
+          61
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Picture",
+          7
+        ],
+        [
+          "Reference",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\s10291-023-01570-x (1)",
+  "title": "Performance assessment of the BDS‑3 PPP‑B2b service for real‑time  earthquake source description: a case study for the 2021 Mw 7.4  Maduo earthquake",
+  "title_zh": "original article",
+  "abstract_zh": ""
+}

@@ -1,0 +1,705 @@
+{
+  "table_of_contents": [
+    {
+      "title": "A Global Database of Strong-Motion\nDisplacement GNSS Recordings and an\nExample Application to PGD Scaling",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.59375,
+          61.875
+        ],
+        [
+          497.25,
+          61.875
+        ],
+        [
+          497.25,
+          154.6875
+        ],
+        [
+          52.59375,
+          154.6875
+        ]
+      ]
+    },
+    {
+      "title": "ABSTRACT",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.892578125,
+          297.0
+        ],
+        [
+          106.62345123291016,
+          297.0
+        ],
+        [
+          106.62345123291016,
+          310.2706604003906
+        ],
+        [
+          52.892578125,
+          310.2706604003906
+        ]
+      ]
+    },
+    {
+      "title": "INTRODUCTION",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          52.294921875,
+          620.5699615478516
+        ],
+        [
+          129.7112579345703,
+          620.5699615478516
+        ],
+        [
+          129.7112579345703,
+          632.5698547363281
+        ],
+        [
+          52.294921875,
+          632.5698547363281
+        ]
+      ]
+    },
+    {
+      "title": "GLOBAL DATASET",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          39.75,
+          452.25
+        ],
+        [
+          132.0,
+          452.25
+        ],
+        [
+          132.0,
+          462.12890625
+        ],
+        [
+          39.75,
+          462.12890625
+        ]
+      ]
+    },
+    {
+      "title": "AN EXAMPLE APPLICATION: PEAK GROUND DISPLACEMENT SCALING",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          310.5,
+          390.75
+        ],
+        [
+          531.75,
+          390.75
+        ],
+        [
+          531.75,
+          414.0
+        ],
+        [
+          310.5,
+          414.0
+        ]
+      ]
+    },
+    {
+      "title": "Background and Method",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          310.5,
+          428.25
+        ],
+        [
+          419.5546875,
+          428.25
+        ],
+        [
+          419.5546875,
+          438.75
+        ],
+        [
+          310.5,
+          438.75
+        ]
+      ]
+    },
+    {
+      "title": "RESULTS AND DISCUSSION",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          322.5,
+          632.25
+        ],
+        [
+          462.0,
+          632.25
+        ],
+        [
+          462.0,
+          642.75
+        ],
+        [
+          322.5,
+          642.75
+        ]
+      ]
+    },
+    {
+      "title": "OTHER POTENTIAL USES OF HR-\nGNSS AND FUTURE OUTLOOK",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          383.0172119140625,
+          260.5699462890625
+        ],
+        [
+          545.141845703125,
+          260.5699462890625
+        ],
+        [
+          545.141845703125,
+          284.5325622558594
+        ],
+        [
+          383.0172119140625,
+          284.5325622558594
+        ]
+      ]
+    },
+    {
+      "title": "CONCLUSIONS",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          52.59375,
+          608.30859375
+        ],
+        [
+          125.71530151367188,
+          608.30859375
+        ],
+        [
+          125.71530151367188,
+          620.5509643554688
+        ],
+        [
+          52.59375,
+          620.5509643554688
+        ]
+      ]
+    },
+    {
+      "title": "DATA AND RESOURCES",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          383.0172119140625,
+          199.16015625
+        ],
+        [
+          501.1933898925781,
+          199.16015625
+        ],
+        [
+          501.1933898925781,
+          212.53216552734375
+        ],
+        [
+          383.0172119140625,
+          212.53216552734375
+        ]
+      ]
+    },
+    {
+      "title": "ACKNOWLEDGMENTS",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          39.4453125,
+          132.2578125
+        ],
+        [
+          149.25,
+          132.2578125
+        ],
+        [
+          149.25,
+          143.25
+        ],
+        [
+          39.4453125,
+          143.25
+        ]
+      ]
+    },
+    {
+      "title": "REFERENCES",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          39.75,
+          434.25
+        ],
+        [
+          105.75,
+          434.25
+        ],
+        [
+          105.75,
+          444.75
+        ],
+        [
+          39.75,
+          444.75
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          179
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          122
+        ],
+        [
+          "Span",
+          87
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          286
+        ],
+        [
+          "Span",
+          44
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          255
+        ],
+        [
+          "Line",
+          88
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          199
+        ],
+        [
+          "Line",
+          62
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          218
+        ],
+        [
+          "Line",
+          83
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          166
+        ],
+        [
+          "Span",
+          113
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          161
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\Ruhl \u7b49 - 2018 - A Global Database of Strong\u2010Motion Displacement GNSS Recordings and an Example Application to PGD Sc"
+}

@@ -1,0 +1,1097 @@
+{
+  "table_of_contents": [
+    {
+      "title": "北斗三号PPP-B2b信号精密单点定位服务可用性分析",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          33.7578125,
+          136.0849609375
+        ],
+        [
+          241.281005859375,
+          136.0849609375
+        ],
+        [
+          241.281005859375,
+          147.31427001953125
+        ],
+        [
+          33.7578125,
+          147.31427001953125
+        ]
+      ]
+    },
+    {
+      "title": "引用本文:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          35.50390625,
+          203.099609375
+        ],
+        [
+          74.21399688720703,
+          203.099609375
+        ],
+        [
+          74.21399688720703,
+          214.154296875
+        ],
+        [
+          35.50390625,
+          214.154296875
+        ]
+      ]
+    },
+    {
+      "title": "您可能感兴趣的其他文章",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.630859375,
+          317.8056640625
+        ],
+        [
+          135.322265625,
+          317.8056640625
+        ],
+        [
+          135.322265625,
+          327.7742919921875
+        ],
+        [
+          34.630859375,
+          327.7742919921875
+        ]
+      ]
+    },
+    {
+      "title": "北斗三号精密单点定位精度分析研究",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.921875,
+          364.263671875
+        ],
+        [
+          180.0,
+          364.263671875
+        ],
+        [
+          180.0,
+          374.2843322753906
+        ],
+        [
+          34.921875,
+          374.2843322753906
+        ]
+      ]
+    },
+    {
+      "title": "北斗三号基本系统伪距单点定位性能分析",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.921875,
+          416.4775390625
+        ],
+        [
+          198.0,
+          416.4775390625
+        ],
+        [
+          198.0,
+          427.48431396484375
+        ],
+        [
+          34.921875,
+          427.48431396484375
+        ]
+      ]
+    },
+    {
+      "title": "BDS卫星可用性评估",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.921875,
+          469.1025390625
+        ],
+        [
+          114.9209976196289,
+          469.1025390625
+        ],
+        [
+          114.9209976196289,
+          480.684326171875
+        ],
+        [
+          34.921875,
+          480.684326171875
+        ]
+      ]
+    },
+    {
+      "title": "北斗二号对北斗三号伪距单点定位精度影响分析",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          36.0,
+          524.8843383789062
+        ],
+        [
+          225.0,
+          524.8843383789062
+        ],
+        [
+          225.0,
+          534.0615234375
+        ],
+        [
+          36.0,
+          534.0615234375
+        ]
+      ]
+    },
+    {
+      "title": "BDS-3三频精密单点定位精度分析",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          34.630859375,
+          577.6416015625
+        ],
+        [
+          169.2989959716797,
+          577.6416015625
+        ],
+        [
+          169.2989959716797,
+          587.0843200683594
+        ],
+        [
+          34.630859375,
+          587.0843200683594
+        ]
+      ]
+    },
+    {
+      "title": "BDS-3卫星对BDS全球定位性能提升分析",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          35.50390625,
+          630.2666015625
+        ],
+        [
+          194.22000122070312,
+          630.2666015625
+        ],
+        [
+          194.22000122070312,
+          640.2743225097656
+        ],
+        [
+          35.50390625,
+          640.2743225097656
+        ]
+      ]
+    },
+    {
+      "title": "北斗三号 PPP-B2b 信号精密单点定位服务\n可用性分析",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          100.109375,
+          133.20703125
+        ],
+        [
+          491.71002197265625,
+          133.20703125
+        ],
+        [
+          491.71002197265625,
+          181.142822265625
+        ],
+        [
+          100.109375,
+          181.142822265625
+        ]
+      ]
+    },
+    {
+      "title": "0     引 言",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          60.53125,
+          502.404296875
+        ],
+        [
+          123.39999389648438,
+          502.404296875
+        ],
+        [
+          123.39999389648438,
+          518.2473754882812
+        ],
+        [
+          60.53125,
+          518.2473754882812
+        ]
+      ]
+    },
+    {
+      "title": "1 PPP-B2b 信号 PPP 服务介绍",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          61.11328125,
+          482.2587890625
+        ],
+        [
+          241.7027707808564,
+          482.2587890625
+        ],
+        [
+          241.7027707808564,
+          494.85307212822795
+        ],
+        [
+          61.11328125,
+          494.85307212822795
+        ]
+      ]
+    },
+    {
+      "title": "1.1 PPP-B2b 信号改正参数",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          61.6953125,
+          665.8023152270703
+        ],
+        [
+          189.1586901763224,
+          665.8023152270703
+        ],
+        [
+          189.1586901763224,
+          675.5494211932324
+        ],
+        [
+          61.6953125,
+          675.5494211932324
+        ]
+      ]
+    },
+    {
+      "title": "1.2 服务范围",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          61.404296875,
+          98.2607421875
+        ],
+        [
+          126.64999389648438,
+          98.2607421875
+        ],
+        [
+          126.64999389648438,
+          110.370361328125
+        ],
+        [
+          61.404296875,
+          110.370361328125
+        ]
+      ]
+    },
+    {
+      "title": "2     PPP-B2b 信号改正数可用性分析",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          60.53125,
+          357.685546875
+        ],
+        [
+          265.32098388671875,
+          357.685546875
+        ],
+        [
+          265.32098388671875,
+          372.86737060546875
+        ],
+        [
+          60.53125,
+          372.86737060546875
+        ]
+      ]
+    },
+    {
+      "title": "3 PPP-B2b 信号可用卫星数分析",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          59.94921875,
+          398.88156723063224
+        ],
+        [
+          252.96221662468514,
+          398.88156723063224
+        ],
+        [
+          252.96221662468514,
+          413.87711487088154
+        ],
+        [
+          59.94921875,
+          413.87711487088154
+        ]
+      ]
+    },
+    {
+      "title": "4     PPP-B2b 信号改正参数匹配性分析",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          59.3671875,
+          425.5224609375
+        ],
+        [
+          278.32098388671875,
+          425.5224609375
+        ],
+        [
+          278.32098388671875,
+          441.3873596191406
+        ],
+        [
+          59.3671875,
+          441.3873596191406
+        ]
+      ]
+    },
+    {
+      "title": "4.1 改正参数与广播星历匹配性",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          59.076171875,
+          452.6572265625
+        ],
+        [
+          206.64999389648438,
+          452.6572265625
+        ],
+        [
+          206.64999389648438,
+          463.7803039550781
+        ],
+        [
+          59.076171875,
+          463.7803039550781
+        ]
+      ]
+    },
+    {
+      "title": "4.2 轨道与钟差改正参数匹配性",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          59.658203125,
+          743.44140625
+        ],
+        [
+          206.64999389648438,
+          743.44140625
+        ],
+        [
+          206.64999389648438,
+          754.4503173828125
+        ],
+        [
+          59.658203125,
+          754.4503173828125
+        ]
+      ]
+    },
+    {
+      "title": "5     结束语",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          61.404296875,
+          248.32421875
+        ],
+        [
+          123.55000305175781,
+          248.32421875
+        ],
+        [
+          123.55000305175781,
+          263.557373046875
+        ],
+        [
+          61.404296875,
+          263.557373046875
+        ]
+      ]
+    },
+    {
+      "title": "参考文献",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          305.857421875,
+          299.201416015625
+        ],
+        [
+          347.42999267578125,
+          299.201416015625
+        ],
+        [
+          347.42999267578125,
+          309.201416015625
+        ],
+        [
+          305.857421875,
+          309.201416015625
+        ]
+      ]
+    },
+    {
+      "title": "作者简介",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          306.1484375,
+          617.1103515625
+        ],
+        [
+          347.2799987792969,
+          617.1103515625
+        ],
+        [
+          347.2799987792969,
+          627.3213958740234
+        ],
+        [
+          306.1484375,
+          627.3213958740234
+        ]
+      ]
+    },
+    {
+      "title": "Availability analysis of BDS-3 PPP-B2b real-time precise point\npositioning service",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          108.2578125,
+          101.138671875
+        ],
+        [
+          485.4140625,
+          101.138671875
+        ],
+        [
+          485.4140625,
+          135.36444091796875
+        ],
+        [
+          108.2578125,
+          135.36444091796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          70
+        ],
+        [
+          "Line",
+          31
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "SectionHeader",
+          9
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          522
+        ],
+        [
+          "Line",
+          60
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          88
+        ],
+        [
+          "Span",
+          38
+        ],
+        [
+          "TableCell",
+          22
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          457
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          103
+        ],
+        [
+          "Span",
+          16
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          168
+        ],
+        [
+          "Line",
+          65
+        ],
+        [
+          "Span",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          100
+        ],
+        [
+          "TableCell",
+          94
+        ],
+        [
+          "Span",
+          17
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          675
+        ],
+        [
+          "TableCell",
+          118
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          472
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "Reference",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          661
+        ],
+        [
+          "Line",
+          116
+        ],
+        [
+          "ListItem",
+          25
+        ],
+        [
+          "Reference",
+          18
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          115
+        ],
+        [
+          "Line",
+          25
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\B2b_0003",
+  "title": "北斗三号PPP-B2b信号精密单点定位服务可用性分析",
+  "title_zh": "北斗三号PPP-B2b信号精密单点定位服务可用性分析",
+  "abstract_zh": "许扬胤,任 夏,明 锋\n\n**Availability analysis of BDS-3 PPP-B2b real-time precise point positioning service**\n\nXU Yangyin, REN Xia, and MING Feng"
+}

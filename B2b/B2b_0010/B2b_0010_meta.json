@@ -1,0 +1,1163 @@
+{
+  "table_of_contents": [
+    {
+      "title": "ORIGINAL ARTICLE",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          54.12890625,
+          65.27294921875
+        ],
+        [
+          143.27590942382812,
+          65.27294921875
+        ],
+        [
+          143.27590942382812,
+          75.52215576171875
+        ],
+        [
+          54.12890625,
+          75.52215576171875
+        ]
+      ]
+    },
+    {
+      "title": "Performance evaluation of BDS\u20113 PPP\u2011B2b precise point positioning \nservice",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          51.023597717285156,
+          105.0546875
+        ],
+        [
+          486.8410949707031,
+          105.0546875
+        ],
+        [
+          486.8410949707031,
+          140.238037109375
+        ],
+        [
+          51.023597717285156,
+          140.238037109375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.0546875,
+          226.3310546875
+        ],
+        [
+          89.10459899902344,
+          226.3310546875
+        ],
+        [
+          89.10459899902344,
+          236.37689208984375
+        ],
+        [
+          50.0546875,
+          236.37689208984375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          50.63671875,
+          511.75537109375
+        ],
+        [
+          118.66639709472656,
+          511.75537109375
+        ],
+        [
+          118.66639709472656,
+          524.2803955078125
+        ],
+        [
+          50.63671875,
+          524.2803955078125
+        ]
+      ]
+    },
+    {
+      "title": "BDS-3 PPP-B2b correction parameters and real-time PPP model",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.7556675062972,
+          418.673828125
+        ],
+        [
+          508.9269521410579,
+          418.673828125
+        ],
+        [
+          508.9269521410579,
+          440.860663507109
+        ],
+        [
+          304.7556675062972,
+          440.860663507109
+        ]
+      ]
+    },
+    {
+      "title": "PPP-B2b correction parameters",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.7556675062972,
+          533.0815165876777
+        ],
+        [
+          449.62720403022666,
+          533.0815165876777
+        ],
+        [
+          449.62720403022666,
+          542.078672985782
+        ],
+        [
+          304.7556675062972,
+          542.078672985782
+        ]
+      ]
+    },
+    {
+      "title": "Real-time PPP model based on PPP-B2b corrections",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          49.541561712846345,
+          446.10900473933646
+        ],
+        [
+          285.98992443324937,
+          446.10900473933646
+        ],
+        [
+          285.98992443324937,
+          455.8559241706161
+        ],
+        [
+          49.541561712846345,
+          455.8559241706161
+        ]
+      ]
+    },
+    {
+      "title": "Accuracy evaluation of PPP\u2011B2b corrections",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          50.0546875,
+          104.93109130859375
+        ],
+        [
+          282.8671875,
+          104.93109130859375
+        ],
+        [
+          282.8671875,
+          117.02783203125
+        ],
+        [
+          50.0546875,
+          117.02783203125
+        ]
+      ]
+    },
+    {
+      "title": "Variation characteristics of correction time series",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          49.47265625,
+          192.72900390625
+        ],
+        [
+          273.2423400878906,
+          192.72900390625
+        ],
+        [
+          273.2423400878906,
+          204.41363525390625
+        ],
+        [
+          49.47265625,
+          204.41363525390625
+        ]
+      ]
+    },
+    {
+      "title": "Accuracy of real\u2011time orbit",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          304.111328125,
+          154.87841796875
+        ],
+        [
+          427.0196228027344,
+          154.87841796875
+        ],
+        [
+          427.0196228027344,
+          166.91363525390625
+        ],
+        [
+          304.111328125,
+          166.91363525390625
+        ]
+      ]
+    },
+    {
+      "title": "Accuracy of real-time clock offset",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          304.7556675062972,
+          593.8123222748815
+        ],
+        [
+          457.4765625,
+          593.8123222748815
+        ],
+        [
+          457.4765625,
+          603.67822265625
+        ],
+        [
+          304.7556675062972,
+          603.67822265625
+        ]
+      ]
+    },
+    {
+      "title": "Availability and matching characteristics \nof PPP\u2011B2b corrections",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          50.0546875,
+          142.43109130859375
+        ],
+        [
+          269.94921875,
+          142.43109130859375
+        ],
+        [
+          269.94921875,
+          166.93511962890625
+        ],
+        [
+          50.0546875,
+          166.93511962890625
+        ]
+      ]
+    },
+    {
+      "title": "Availability of corrections",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          50.0546875,
+          268.41363525390625
+        ],
+        [
+          167.84140014648438,
+          268.41363525390625
+        ],
+        [
+          167.84140014648438,
+          279.4136047363281
+        ],
+        [
+          50.0546875,
+          279.4136047363281
+        ]
+      ]
+    },
+    {
+      "title": "Matching characteristics between corrections \nand broadcast ephemeris",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          306.1417236328125,
+          580.8205413818359
+        ],
+        [
+          514.8304443359375,
+          580.8205413818359
+        ],
+        [
+          514.8304443359375,
+          604.8369140625
+        ],
+        [
+          306.1417236328125,
+          604.8369140625
+        ]
+      ]
+    },
+    {
+      "title": "Matching characteristics between the orbit \nand clock ofset corrections",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          50.0546875,
+          180.91363525390625
+        ],
+        [
+          248.4593048095703,
+          180.91363525390625
+        ],
+        [
+          248.4593048095703,
+          204.40960693359375
+        ],
+        [
+          50.0546875,
+          204.40960693359375
+        ]
+      ]
+    },
+    {
+      "title": "Positioning performance of real\u2011time PPP",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          303.8203125,
+          141.3603515625
+        ],
+        [
+          526.6992797851562,
+          141.3603515625
+        ],
+        [
+          526.6992797851562,
+          154.43109130859375
+        ],
+        [
+          303.8203125,
+          154.43109130859375
+        ]
+      ]
+    },
+    {
+      "title": "Positioning accuracy",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          304.40234375,
+          354.4456787109375
+        ],
+        [
+          400.2665100097656,
+          354.4456787109375
+        ],
+        [
+          400.2665100097656,
+          365.4456787109375
+        ],
+        [
+          304.40234375,
+          365.4456787109375
+        ]
+      ]
+    },
+    {
+      "title": "Convergence time",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          50.0546875,
+          231.35205078125
+        ],
+        [
+          133.3476104736328,
+          231.35205078125
+        ],
+        [
+          133.3476104736328,
+          242.61468505859375
+        ],
+        [
+          50.0546875,
+          242.61468505859375
+        ]
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          304.40234375,
+          56.39910888671875
+        ],
+        [
+          370.75390625,
+          56.39910888671875
+        ],
+        [
+          370.75390625,
+          68.39910888671875
+        ],
+        [
+          304.40234375,
+          68.39910888671875
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          50.0546875,
+          182.30078125
+        ],
+        [
+          109.8716049194336,
+          182.30078125
+        ],
+        [
+          109.8716049194336,
+          194.40350341796875
+        ],
+        [
+          50.0546875,
+          194.40350341796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          59
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          109
+        ],
+        [
+          "Span",
+          66
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          101
+        ],
+        [
+          "Line",
+          100
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          117
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          67
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          71
+        ],
+        [
+          "TableCell",
+          35
+        ],
+        [
+          "Span",
+          27
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          124
+        ],
+        [
+          "Span",
+          27
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "FigureGroup",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          268
+        ],
+        [
+          "Line",
+          129
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          225
+        ],
+        [
+          "Line",
+          101
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          64
+        ],
+        [
+          "Line",
+          59
+        ],
+        [
+          "Span",
+          19
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          199
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "TableCell",
+          40
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          277
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "TableCell",
+          38
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          260
+        ],
+        [
+          "Line",
+          126
+        ],
+        [
+          "ListItem",
+          36
+        ],
+        [
+          "Reference",
+          35
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          101
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Picture",
+          5
+        ],
+        [
+          "Reference",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\B2b_0010"
+}

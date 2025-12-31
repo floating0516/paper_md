@@ -1,0 +1,829 @@
+{
+  "table_of_contents": [
+    {
+      "title": "ORIGINAL ARTICLE\nOpen Access",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          59.3671875,
+          89.60546875
+        ],
+        [
+          535.5146484375,
+          89.60546875
+        ],
+        [
+          535.5146484375,
+          104.7147216796875
+        ],
+        [
+          59.3671875,
+          104.7147216796875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          505.494140625,
+          109.689453125
+        ],
+        [
+          537.505859375,
+          109.689453125
+        ],
+        [
+          537.505859375,
+          137.498046875
+        ],
+        [
+          505.494140625,
+          137.498046875
+        ]
+      ]
+    },
+    {
+      "title": "Principle and performance of BDSBAS \nand PPP-B2b of BDS-3",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          56.62199783325195,
+          119.62274169921875
+        ],
+        [
+          437.5956115722656,
+          119.62274169921875
+        ],
+        [
+          437.5956115722656,
+          169.61474609375
+        ],
+        [
+          56.62199783325195,
+          169.61474609375
+        ]
+      ]
+    },
+    {
+      "title": "Abstract",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          62.27734375,
+          227.48974609375
+        ],
+        [
+          102.05609893798828,
+          227.48974609375
+        ],
+        [
+          102.05609893798828,
+          238.93499755859375
+        ],
+        [
+          62.27734375,
+          238.93499755859375
+        ]
+      ]
+    },
+    {
+      "title": "Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          56.166015625,
+          437.59912109375
+        ],
+        [
+          114.68206787109375,
+          437.59912109375
+        ],
+        [
+          114.68206787109375,
+          447.9098815917969
+        ],
+        [
+          56.166015625,
+          447.9098815917969
+        ]
+      ]
+    },
+    {
+      "title": "BDSBAS",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          304.7243957519531,
+          530.29443359375
+        ],
+        [
+          342.234375,
+          530.29443359375
+        ],
+        [
+          342.234375,
+          541.9976959228516
+        ],
+        [
+          304.7243957519531,
+          541.9976959228516
+        ]
+      ]
+    },
+    {
+      "title": "PPP‑B2b",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          56.45703125,
+          511.75537109375
+        ],
+        [
+          96.03515625,
+          511.75537109375
+        ],
+        [
+          96.03515625,
+          522.3386840820312
+        ],
+        [
+          56.45703125,
+          522.3386840820312
+        ]
+      ]
+    },
+    {
+      "title": "Possible future developments for BDSBAS \nand satellite‑based PPP",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          55.875,
+          327.4530029296875
+        ],
+        [
+          249.97239685058594,
+          327.4530029296875
+        ],
+        [
+          249.97239685058594,
+          349.75250244140625
+        ],
+        [
+          55.875,
+          349.75250244140625
+        ]
+      ]
+    },
+    {
+      "title": "Conclusions",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          303.529296875,
+          458.7132873535156
+        ],
+        [
+          359.8603210449219,
+          458.7132873535156
+        ],
+        [
+          359.8603210449219,
+          469.0132751464844
+        ],
+        [
+          303.529296875,
+          469.0132751464844
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgements",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          261.66729857819905
+        ],
+        [
+          121.60201511335012,
+          261.66729857819905
+        ],
+        [
+          121.60201511335012,
+          271.1337890625
+        ],
+        [
+          55.54659949622166,
+          271.1337890625
+        ]
+      ]
+    },
+    {
+      "title": "Authors' contributions",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          289.4085308056872
+        ],
+        [
+          130.6095717884131,
+          289.4085308056872
+        ],
+        [
+          130.6095717884131,
+          296.625
+        ],
+        [
+          55.54659949622166,
+          296.625
+        ]
+      ]
+    },
+    {
+      "title": "Funding",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          353.1383886255924
+        ],
+        [
+          83.31989924433249,
+          353.1383886255924
+        ],
+        [
+          83.31989924433249,
+          360.35302734375
+        ],
+        [
+          55.54659949622166,
+          360.35302734375
+        ]
+      ]
+    },
+    {
+      "title": "Availability of data and materials",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.875,
+          406.37156398104264
+        ],
+        [
+          165.13853904282115,
+          406.37156398104264
+        ],
+        [
+          165.13853904282115,
+          415.19775390625
+        ],
+        [
+          55.875,
+          415.19775390625
+        ]
+      ]
+    },
+    {
+      "title": "Declarations",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          446.85876777251184
+        ],
+        [
+          108.09068010075566,
+          446.85876777251184
+        ],
+        [
+          108.09068010075566,
+          455.8559241706161
+        ],
+        [
+          55.54659949622166,
+          455.8559241706161
+        ]
+      ]
+    },
+    {
+      "title": "Competing interests",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          467.1023696682464
+        ],
+        [
+          123.10327455919395,
+          467.1023696682464
+        ],
+        [
+          123.10327455919395,
+          476.99462890625
+        ],
+        [
+          55.54659949622166,
+          476.99462890625
+        ]
+      ]
+    },
+    {
+      "title": "Author details",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          54.12890625,
+          493.21630859375
+        ],
+        [
+          104.33753148614609,
+          493.21630859375
+        ],
+        [
+          104.33753148614609,
+          501.71337890625
+        ],
+        [
+          54.12890625,
+          501.71337890625
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          55.54659949622166,
+          610.63037109375
+        ],
+        [
+          92.32745591939546,
+          610.63037109375
+        ],
+        [
+          92.32745591939546,
+          619.12744140625
+        ],
+        [
+          55.54659949622166,
+          619.12744140625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          55.875,
+          156.8095703125
+        ],
+        [
+          124.5546875,
+          156.8095703125
+        ],
+        [
+          124.5546875,
+          164.5341796875
+        ],
+        [
+          55.875,
+          164.5341796875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          319.53515625,
+          584.36669921875
+        ],
+        [
+          523.24609375,
+          584.36669921875
+        ],
+        [
+          523.24609375,
+          608.31298828125
+        ],
+        [
+          319.53515625,
+          608.31298828125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          165
+        ],
+        [
+          "Line",
+          71
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          229
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "Text",
+          12
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          262
+        ],
+        [
+          "Line",
+          86
+        ],
+        [
+          "TableCell",
+          54
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          331
+        ],
+        [
+          "TableCell",
+          103
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          203
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          272
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          191
+        ],
+        [
+          "Span",
+          108
+        ],
+        [
+          "ListItem",
+          27
+        ],
+        [
+          "Reference",
+          27
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          8
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          30
+        ],
+        [
+          "Line",
+          11
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\B2b_0005",
+  "title": "Principle and performance of BDSBAS  and PPP-B2b of BDS-3",
+  "title_zh": "original article open access",
+  "abstract_zh": ""
+}
